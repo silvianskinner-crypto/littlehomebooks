@@ -118,7 +118,7 @@ fbq('track', 'PageView');
 <script>
 /* Pixel Ruby's Kitchen: conta o clique em comprar (InitiateCheckout) antes de ir pra Stripe. */
 (function(){
-  var precos = {'7sY00ceLJ4td5hv5idcs800': ['cookbook', 19.90], '7sYbIUcDB4td4dr8upcs801': ['both-books', 24.90]};
+  var precos = {'7sY00ceLJ4td5hv5idcs800': ['cookbook', 9.90], '7sYbIUcDB4td4dr8upcs801': ['both-books', 24.90]};
   document.addEventListener('click', function(ev){
     var a = ev.target.closest ? ev.target.closest('a[href*="buy.stripe.com"]') : null;
     if (!a || !window.fbq) return;
@@ -130,7 +130,7 @@ fbq('track', 'PageView');
 </script>
 </head>
 <body>
-<div class="bar"><div class="wrap"><b>Little Home Books</b><a class="cart js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-barra-receitas">🛒 Buy now · $19.90</a></div></div>
+<div class="bar"><div class="wrap"><b>Little Home Books</b><a class="cart js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-barra-receitas">🛒 Buy now · $9.90</a></div></div>
 <!-- TESTIMONIALS: add only real buyer quotes here -->
 <main>
 <!-- 1 · headline (Etapa 2, option 2) → Ruby video → button (Victor Lopes + AURA IA, 22/10) -->
@@ -140,7 +140,7 @@ fbq('track', 'PageView');
 <!-- VIDEO: Ruby holding the book, 55 s, 9:16 (Flow Omni + Remotion, 22/10/2026) -->
 <div class="vid"><video controls playsinline preload="metadata" poster="/ruby-kitchen/img/ruby-video-pagina-poster.jpg" width="720" height="1280" aria-label="Ruby Mae shows her cookbook and answers common questions"><source src="/ruby-kitchen/img/ruby-video-pagina.mp4" type="video/mp4"></video></div>
 <p class="under">100 homestyle recipes. Instant PDF download. One payment. Yours to keep.</p>
-<a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-topo-receitas">Get my cookbook · $19.90</a>
+<a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-topo-receitas">Get my cookbook · $9.90</a>
 <p class="trust">Pay once · Instant PDF · 30-day money-back guarantee</p>
 <a class="alt" href="/natural-remedies/">Came for a home remedy? See my 80 Natural Remedies →</a>
 </div></section>
@@ -175,15 +175,15 @@ fbq('track', 'PageView');
 <li>116 pages you can keep on your phone, tablet or computer, or print at home</li>
 </ul>
 <div class="bonus"><p class="eye">Free with your cookbook</p><p><b>Pantry &amp; Shopping Guide.</b> What to keep in your kitchen and what to put on your grocery list, so you’re ready the first time you open the book.</p></div>
-<div class="mid"><a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-meio-receitas">Get my cookbook · $19.90</a><p class="trust">Pay once · Instant PDF · 30-day money-back guarantee</p></div>
+<div class="mid"><a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-meio-receitas">Get my cookbook · $9.90</a><p class="trust">Pay once · Instant PDF · 30-day money-back guarantee</p></div>
 </div></section>
 
 <!-- 5 · pick your book -->
 <section class="books"><div class="wrap">
 <h2>Pick your book</h2>
 <div class="cards">
-<article class="card hi"><p class="ban">Includes the free Pantry &amp; Shopping Guide</p><div class="top"><img src="/ruby-kitchen/img/produto-receitas-600.jpg" alt="" width="600" height="600" loading="lazy"><span>Ruby Mae’s Kitchen</span></div><div class="in"><p class="eye">Digital cookbook · PDF</p><h3>100 homestyle recipes</h3><p class="t">Seven collections, from bread and biscuits to sweets. 116 pages, instant download.</p><a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-card-receitas">Get my cookbook</a><p class="price"><b>$19.90</b> · pay once</p></div></article>
-<article class="card"><div class="top"><img src="/ruby-kitchen/img/produto-pacote-600.jpg" alt="" width="600" height="600" loading="lazy"><span>Both of Ruby’s books</span></div><div class="in"><p class="eye">Both books · One purchase</p><h3>Cookbook + 80 Natural Remedies</h3><p class="t">The cookbook and the remedies book together, two PDFs. Bought separately: $29.80. You save $4.90.</p><a class="go js-buy" href="https://buy.stripe.com/7sYbIUcDB4td4dr8upcs801" data-oferta="pacote" data-goatcounter-click="rubyv3-comprar-card-pacote">Get my two books</a><p class="price"><s>$29.80</s> <b>$24.90</b> · pay once</p></div></article>
+<article class="card hi"><p class="ban">Includes the free Pantry &amp; Shopping Guide</p><div class="top"><img src="/ruby-kitchen/img/produto-receitas-600.jpg" alt="" width="600" height="600" loading="lazy"><span>Ruby Mae’s Kitchen</span></div><div class="in"><p class="eye">Digital cookbook · PDF</p><h3>100 homestyle recipes</h3><p class="t">Seven collections, from bread and biscuits to sweets. 116 pages, instant download.</p><a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-card-receitas">Get my cookbook</a><p class="price"><s>$19.90</s> <b>$9.90</b> · special price until Dec 7</p></div></article>
+<article class="card"><div class="top"><img src="/ruby-kitchen/img/produto-pacote-600.jpg" alt="" width="600" height="600" loading="lazy"><span>Both of Ruby’s books</span></div><div class="in"><p class="eye">Both books · One purchase</p><h3>Cookbook + 80 Natural Remedies</h3><p class="t">The cookbook and the remedies book together, two PDFs.</p><a class="go js-buy" href="https://buy.stripe.com/7sYbIUcDB4td4dr8upcs801" data-oferta="pacote" data-goatcounter-click="rubyv3-comprar-card-pacote">Get my two books</a><p class="price"><b>$24.90</b> · pay once</p></div></article>
 </div>
 </div></section>
 
@@ -209,13 +209,13 @@ fbq('track', 'PageView');
 <h2>There’s always room for something homemade</h2>
 <p>Maybe tonight you just want an easy supper. Maybe you’re planning Sunday dinner. Either way, there’s a recipe waiting for you.</p>
 <p class="sign">Come on in, sugar.<br>Ruby Mae</p>
-<a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-fim-receitas">Get my cookbook · $19.90</a>
+<a class="go js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-fim-receitas">Get my cookbook · $9.90</a>
 <a class="alt js-buy" href="https://buy.stripe.com/7sYbIUcDB4td4dr8upcs801" data-oferta="pacote" data-goatcounter-click="rubyv3-comprar-fim-pacote">Or get both books for $24.90 →</a>
 <p class="trust">Pay once · Instant PDF · 30-day money-back guarantee</p>
 </div></section>
 </main>
 <footer><div class="wrap"><p>These books are not medical or nutrition advice. The recipes are made without wheat flour but are not certified gluten-free.</p><p><a href="mailto:ruby@littlehomebooks.com">ruby@littlehomebooks.com</a> · <a href="/refunds/">Refunds</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · © 2026 Little Home Books</p></div></footer>
-<div class="fix"><a class="js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-fixo-receitas">Get my cookbook · $19.90</a></div>
+<div class="fix"><a class="js-buy" href="https://buy.stripe.com/7sY00ceLJ4td5hv5idcs800?prefilled_promo_code=SUGAR" data-oferta="receitas" data-goatcounter-click="rubyv3-comprar-fixo-receitas">Get my cookbook · $9.90</a></div>
 <script>
 /* Mapa da visita (GoatCounter): mesmo mecanismo da v2, com prefixo proprio rubyv3. */
 (function(){
